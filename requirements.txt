@@ -8,7 +8,7 @@ neuro-san==0.6.76
 #    PeriodicEventInitiator and TempNetworkStorageUpdater at runtime.
 # 1.2.45-1.2.48 have session and avoid eager_task_factory. Pinned exact to
 # 1.2.47 to match the known-good fleet config on the other Go2.
-leaf-common==1.2.47
+leaf-common==1.5.3
 
 # nsflow gates the python-dotenv floor: 0.5.20-0.6.14 hard-pin
 # python-dotenv==1.0.1, which carries the set_key symlink advisory

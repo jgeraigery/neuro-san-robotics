@@ -15,7 +15,7 @@ leaf-common==1.2.47
 # (GHSA / CVE fixed in 1.2.2). 0.6.15+ relaxes that pin and still accepts
 # neuro-san>=0.6.32,<0.7, so this moves without disturbing the pins above.
 # Bumping python-dotenv without bumping nsflow makes pip fail outright.
-nsflow==0.6.18
+nsflow==0.7.6
 langchain-google-genai
 
 # To use a .env file for environment variables

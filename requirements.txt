@@ -1,5 +1,5 @@
 # Neuro SAN
-neuro-san==0.6.76
+neuro-san==0.7.32
 # Pin leaf-common into a narrow working window:
 #  - 1.3.0+ dropped leaf_common.session, which leaf-server-common 0.1.25 still
 #    imports (ModuleNotFoundError: No module named 'leaf_common.session').
